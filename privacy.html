@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 - 집내비</title>
+<link rel="icon" href="icon-192.png">
+<!-- main 안의 글은 앱 설정 화면에도 그대로 들어가요 (tools/build-app-web.mjs). 고치면 묶음 파일도 다시 만들어요 -->
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#322b26,#f1ede7);--mut:light-dark(#6b5f56,#b5b1ab);--bg:light-dark(#fcf7f0,#14161c);--card:light-dark(#fff,#1e222b);--head:light-dark(#dfeefd,#1a2438);--acc:light-dark(#2459c9,#93b9fb)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+header{background:var(--head);padding:26px 20px 58px}header div{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:14px}header img{border-radius:15px}
+h1{font-size:1.45rem;line-height:1.35;margin:0}
+main{box-sizing:border-box;max-width:720px;width:calc(100% - 28px);margin:-34px auto 40px;background:var(--card);border-radius:20px;padding:10px 22px 26px;box-shadow:0 10px 30px light-dark(#7a553024,#0000)}
+h2{font-size:1.08rem;margin:30px 0 6px}p{margin:10px 0}ul{margin:8px 0;padding-left:1.2rem}li{margin:6px 0}li::marker{color:var(--acc)}
+</style></head>
+<body>
+<header><div><img src="icon-192.png" alt="" width="56" height="56"><h1>개인정보처리방침</h1></div></header>
+<main>
+<p><b>집내비</b>(이하 "앱")는 회원가입과 로그인이 없으며, 이름·연락처·위치·기기 식별자를 수집하지 않습니다. 시행일: 2026년 12월 25일</p>
+
+<h2>1. 이용자가 입력한 내용</h2>
+<p>앱에 넣은 금액, 이름, 메모, 사진, 날짜는 개발자나 다른 곳으로 보내지 않습니다. 계산과 단지 찾기는 모두 기기 안에서 합니다. 앱에는 광고와 이용 분석 도구가 없습니다.</p>
+<ul>
+<li>단지 찾기에서 카카오맵이나 네이버 지도를 누르면, 그 지도에서 단지를 찾도록 단지 이름이 주소에 담겨 전달됩니다.</li>
+<li>다른 누리집으로 가는 버튼은 첫 화면만 열며, 입력한 내용을 전달하지 않습니다.</li>
+</ul>
+
+<h2>2. 기기에 저장되는 정보</h2>
+<p>최근 찾아본 단지, 화면 설정과 함께 예산 계산에 넣은 소득·보유 금액, 전세 진단에 넣은 금액, 본 집 노트(이름·점수·메모·사진), 관심 단지, 계약 날짜와 알림 설정은 이용자 기기의 앱 저장소에만 보관되며 개발자에게 전송되지 않습니다. 설정 화면의 "예산·노트·사진까지 모두 지우기"를 누르거나 앱을 삭제하면 함께 지워집니다.</p>
+<ul>
+<li><b>사진</b>: 본 집 노트에 넣은 사진은 작게 줄여 기기 안에만 저장합니다. 줄이는 과정에서 사진에 들어 있던 촬영 위치 정보는 지워집니다. 사진은 개발자에게 보내지 않습니다. 앱은 카메라·사진첩 권한을 요구하지 않고, 이용자가 카메라 앱으로 찍거나 직접 고른 사진만 받습니다.</li>
+<li><b>계약 기한 알림</b>: 이용자가 알림을 켰을 때만 알림 권한을 묻고, 휴대폰 안에 예약합니다. 서버를 거치지 않습니다.</li>
+<li><b>백업 파일</b>: "백업 파일 만들기"를 누르면 노트·사진·예산·계약 일정·설정이 담긴 파일을 만들어 기기의 공유 창으로 넘깁니다. 파일은 잠겨 있지 않으므로 이용자가 직접 안전한 곳에 보관해야 합니다.</li>
+<li>휴대폰의 구글 백업을 켜 둔 경우, 안드로이드가 앱 저장 내용을 이용자 본인의 구글 계정에 백업할 수 있습니다. 휴대폰 설정에서 끌 수 있습니다.</li>
+</ul>
+<p>앱은 마이크, 카메라, 위치, 연락처 권한을 요구하지 않습니다.</p>
+
+<h2>3. 외부 서비스</h2>
+<ul>
+<li>지도와 누리집 버튼을 누르면 해당 웹사이트로 이동하며, 그 사이트의 개인정보처리방침이 적용됩니다.</li>
+<li>글꼴은 Google Fonts에서 불러오며, 이때 기기의 IP 주소 등 일반적인 접속 정보가 전달될 수 있습니다.</li>
+<li>앱을 켤 때 최신 대출 규정과 평균 금리가 담긴 파일을 GitHub(raw.githubusercontent.com)에서 내려받습니다. 이때 기기의 IP 주소 등 일반적인 접속 정보가 GitHub에 전달될 수 있지만, 소득·금액 같은 입력 내용은 보내지 않습니다.</li>
+<li>단지 이름 칸을 처음 쓸 때 전국 아파트 단지 이름 목록을 같은 곳에서 내려받아 기기 안에 저장하고, 일주일이 지나면 새로 받습니다. 입력한 글자로 단지를 찾는 일은 기기 안에서만 하며, 입력한 글자는 GitHub에 보내지 않습니다.</li>
+<li>공유·보내기 버튼을 누르면 이용자가 고른 글, 사진, 본 집 한 장 그림만 기기의 공유 창으로 넘겨집니다. 어디로 보낼지는 이용자가 고릅니다.</li>
+</ul>
+
+<h2>4. 참고</h2>
+<p>앱의 계산은 참고용이며 투자 권유나 법률 자문이 아닙니다. 앱은 정부 기관이 만든 것이 아니며, 규정과 금리는 공개된 자료를 확인해 넣은 값입니다.</p>
+
+<h2>5. 문의</h2>
+<p>개인정보 관련 문의: <b>allback100@naver.com</b></p>
+
+<h2>6. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.</p>
+</main>
+</body></html>
