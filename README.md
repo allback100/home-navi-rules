@@ -39,3 +39,10 @@
 
 ## 개인정보처리방침
 `privacy.html`은 집내비 앱의 개인정보처리방침이에요 (스토어에 적는 공개 주소용).
+
+## near/
+
+시·군·구별로 아파트 단지에서 역·학교·상가·공원까지의 직선거리와 개수를 미리 계산한 파일이에요 (`tools/near.mjs`로 만들어요). 단지 찾기에서 고른 단지가 있는 지역 파일 하나만 받아요.
+
+- 상가: 소상공인시장진흥공단 상가(상권)정보 / 학교·도서관: 공공데이터포털 표준데이터
+- 역·공원·큰 가게·일부 단지 위치: © [OpenStreetMap](https://www.openstreetmap.org/copyright) 기여자. 그래서 `near/` 폴더는 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)으로 공개해요
